@@ -180,7 +180,7 @@ SYSMMU_RESOURCE(EXYNOS5, isp) {
 
 static struct sysmmu_resource_map sysmmu_resmap5[] __initdata = {
 	SYSMMU_RESOURCE_MAPPING(5,	jpeg,	jpeg),
-	SYSMMU_RESOURCE_MAPPING(5,	fimd1,	fimd1),
+	SYSMMU_RESOURCE_MAPPING_PD(5,	fimd1,	fimd1, PD_DISP1),
 	SYSMMU_RESOURCE_MAPPING(5,	2d,	2d),
 	SYSMMU_RESOURCE_MAPPING(5,	rot,	rot),
 	SYSMMU_RESOURCE_MAPPING_PD(5,	tv,	tv,	PD_DISP1),
