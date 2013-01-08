@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "N8Ews85g",
+        "filename": "arch/arm/mach-exynos/tmu-exynos.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2013-01-08T18:59:27Z",
+      "side": 1,
+      "message": "maybe call exynos_thermal_throttle twice, which will throttle by 2 steps?",
+      "revId": "3c51fe153a780b57449eea136332387ec043de0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
