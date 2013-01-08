@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "N8NWhTk4",
+        "filename": "arch/arm/mach-exynos/tmu-exynos.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1005480
+      },
+      "writtenOn": "2013-01-08T03:17:00Z",
+      "side": 1,
+      "message": "It should throttle even when going from tripped -\u003e throttled. Uploading new patch.",
+      "revId": "93f7825dacc62867036dbf75d14f7aaf1007d699",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
