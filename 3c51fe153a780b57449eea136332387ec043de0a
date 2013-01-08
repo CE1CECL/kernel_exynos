@@ -16,6 +16,24 @@
       "revId": "3c51fe153a780b57449eea136332387ec043de0a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "N8bRtrsI",
+        "filename": "arch/arm/mach-exynos/tmu-exynos.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 1005480
+      },
+      "writtenOn": "2013-01-08T21:36:40Z",
+      "side": 1,
+      "message": "Hacky. But doesn\u0027t hurt.\nDone in https://partner-android-review.googlesource.com/#/c/29053/",
+      "parentUuid": "N8Ews85g",
+      "revId": "3c51fe153a780b57449eea136332387ec043de0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
