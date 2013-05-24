@@ -165,8 +165,7 @@ endif
 
 # Tell the Linux build system from which .o file to create the kernel module
 obj-$(CONFIG_MALI_T6XX) += mali_kbase.o
-obj-$(CONFIG_MALI_T6XX) += platform/mali_kbase_platform.o
-obj-$(CONFIG_MALI_T6XX) += platform/mali_kbase_dvfs.o
+obj-$(CONFIG_MALI_T6XX) += platform/
 
 # Tell the Linux build system to enable building of our .c files
 mali_kbase-y := $(SRC:.c=.o)
